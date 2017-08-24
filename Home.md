@@ -1,4 +1,4 @@
-## ThuCommix.EntityFramework Documentation
+## Concordia.Framework Documentation
 ### Index
 
 * Installation
@@ -9,4 +9,3 @@
 * Intercepting entity save or delete
 * Intercepting commits
 * Handling property changes on a entity
-* Using user defined db functions
